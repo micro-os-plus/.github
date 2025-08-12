@@ -30,6 +30,8 @@ There are also several source packages with 3rd party content, grouped in a sepa
 
 **µOS++ IVe** will be the fourth edition of µOS++. Work is currently under way to modularise the project, with code split over several source packages, each stored in a separate Git repo.
 
+#### [micro-os-plus-iv-monorepo](https://github.com/micro-os-plus/micro-os-plus-iv-monorepo)
+
 ### µOS++ source packages
 
 The projects are listed below, in alphabetical order. The **version** badge shows the package.json version in the stable branch (`xpack`), and the **tag** badge shows the latest tag by date.
