@@ -107,7 +107,7 @@ The projects are listed in alphabetical order. The **version** badge shows the p
 [![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/diag-trace-xpack)](https://github.com/micro-os-plus/diag-trace-xpack/tags/)
 [![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/diag-trace.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/diag-trace/)
 [![npm](https://img.shields.io/npm/dt/@micro-os-plus/diag-trace)](https://www.npmjs.com/package/@micro-os-plus/diag-trace/)
-[![CI on Push](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/CI.yml/badge.svg)](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/CI.yml)
+[![CI on Push](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/test-ci.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fmicro-os-plus.github.io%2Fdiag-trace-xpack%2F)](https://micro-os-plus.github.io/diag-trace-xpack/)
 
 #### [micro-test-plus-xpack](https://github.com/micro-os-plus/micro-test-plus-xpack/)
