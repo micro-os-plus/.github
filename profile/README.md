@@ -144,7 +144,7 @@ The projects are listed in alphabetical order. The **version** badge shows the p
 
 ### µOS++ source packages (work in progress)
 
-These package require some more work to be updated.
+These packages require some more updates and attention to be fully functional.
 
 #### [cmsis-os-xpack](https://github.com/micro-os-plus/cmsis-os-xpack/)
 
