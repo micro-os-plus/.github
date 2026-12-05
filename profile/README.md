@@ -4,23 +4,56 @@
 
 **µOS++ IIIe** (_micro oh ɛs plus plus third edition_) is the third iteration of µOS++, a POSIX-like, portable, open source, royalty-free, multi-tasking real-time framework intended for 32/64-bits embedded applications, written in C++. ([User's manual](http://micro-os-plus.github.io/user-manual/), [API reference](http://micro-os-plus.github.io/reference/cmsis-plus/))
 
+
+#### [micro-os-plus-iii-suite](https://github.com/micro-os-plus/micro-os-plus-iii-suite) - monorepo
+
 The original monolithic version of the project is available from:
 
-#### [micro-os-plus-iii](https://github.com/micro-os-plus/micro-os-plus-iii)
+#### [micro-os-plus-iii-rtos-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack)
 
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii)](https://github.com/micro-os-plus/micro-os-plus-iii/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii)](https://github.com/micro-os-plus/micro-os-plus-iii/tags/)
-[![CI on Push](https://github.com/micro-os-plus/micro-os-plus-iii/actions/workflows/ci.yml/badge.svg)](https://github.com/micro-os-plus/micro-os-plus-iii/actions/workflows/ci.yml)
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-rtos-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-rtos-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack/tags/)
+[![CI on Push](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack/actions/workflows/ci.yml/badge.svg)](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack/actions/workflows/ci.yml)
 
-#### [micro-os-plus-iii-cortexm](https://github.com/micro-os-plus/micro-os-plus-iii-cortexm)
+#### [micro-os-plus-iii-architecture-cortexm-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-cortexm-xpack)
 
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-cortexm)](https://github.com/micro-os-plus/micro-os-plus-iii-cortexm/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-cortexm)](https://github.com/micro-os-plus/micro-os-plus-iii-cortexm/tags/)
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-architecture-cortexm-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-cortexm-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-architecture-cortexm-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-cortexm-xpack/tags/)
 
-#### [micro-os-plus-iii-posix-arch](https://github.com/micro-os-plus/micro-os-plus-iii-posix-arch)
+#### [micro-os-plus-iii-architecture-synthetic-posix-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-synthetic-posix-xpack)
 
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-posix-arch)](https://github.com/micro-os-plus/micro-os-plus-iii-posix-arch/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-posix-arch)](https://github.com/micro-os-plus/micro-os-plus-iii-posix-arch/tags/)
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-architecture-synthetic-posix-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-synthetic-posix-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-architecture-synthetic-posix-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-architecture-synthetic-posix-xpack/tags/)
+
+#### [micro-os-plus-iii-devices-qemu-cortexm-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-devices-qemu-cortexm-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-devices-qemu-cortexm-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-devices-qemu-cortexm-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-devices-qemu-cortexm-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-devices-qemu-cortexm-xpack/tags/)
+
+#### [device-stm32f411ret6-cubemx-xpack](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32f411ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32f411ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/tags/)
+
+#### [device-stm32h533ret6-cubemx-xpack](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32h533ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32h533ret6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h533ret6-cubemx-xpack/tags/)
+
+#### [device-stm32f767zit6-cubemx-xpack](https://github.com/micro-os-plus/device-stm32f767zit6-cubemx-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32f767zit6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32f767zit6-cubemx-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32f767zit6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32f767zit6-cubemx-xpack/tags/)
+
+#### [device-stm32h745zit6-cubemx-xpack](https://github.com/micro-os-plus/device-stm32h745zit6-cubemx-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/device-stm32h745zit6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h745zit6-cubemx-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/device-stm32h745zit6-cubemx-xpack)](https://github.com/micro-os-plus/device-stm32h745zit6-cubemx-xpack/tags/)
+
+#### [micro-os-plus-iii-tests-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-tests-xpack)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-tests-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-tests-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-tests-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-tests-xpack/tags/)
 
 #### 3rd party packages
 
