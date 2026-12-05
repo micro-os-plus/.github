@@ -60,9 +60,40 @@ The original (less modular) version of the project is available from:
 [![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-iii-tests-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-tests-xpack/blob/xpack/package.json)
 [![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-iii-tests-xpack)](https://github.com/micro-os-plus/micro-os-plus-iii-tests-xpack/tags/)
 
-#### 3rd party packages
+### 3rd party packages
 
-There are also several source packages with 3rd party content, grouped in a separate GitHub organisation [xpacks](https://github.com/xpacks), now deprecated.
+There are also several source packages with 3rd party content, grouped in a separate GitHub organisation [xpack-3rd-party](https://github.com/xpack-3rd-party). The initial GitHub organisation where such 3rd packages were located ([xpacks](https://github.com/xpacks)), is now deprecated.
+
+#### [xpack-3rd-party/arm-cmsis-core-xpack](https://github.com/xpack-3rd-party/arm-cmsis-core-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/arm-cmsis-core-xpack)](https://github.com/xpack-3rd-party/arm-cmsis-core-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/arm-cmsis-core-xpack)](https://github.com/xpack-3rd-party/arm-cmsis-core-xpack/tags/)
+
+#### [xpack-3rd-party/arm-cmsis-rtos-validator-xpack](https://github.com/xpack-3rd-party/arm-cmsis-rtos-validator-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/arm-cmsis-rtos-validator-xpack)](https://github.com/xpack-3rd-party/arm-cmsis-rtos-validator-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/arm-cmsis-rtos-validator-xpack)](https://github.com/xpack-3rd-party/arm-cmsis-rtos-validator-xpack/tags/)
+
+#### [xpack-3rd-party/chan-fatfs-xpack](https://github.com/xpack-3rd-party/chan-fatfs-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/chan-fatfs-xpack)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/chan-fatfs-xpack)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/tags/)
+
+#### [xpack-3rd-party/libucontext-xpack](https://github.com/xpack-3rd-party/libucontext-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/libucontext-xpack)](https://github.com/xpack-3rd-party/libucontext-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/libucontext-xpack)](https://github.com/xpack-3rd-party/libucontext-xpack/tags/)
+
+#### [xpack-3rd-party/segger-rtt-xpack](https://github.com/xpack-3rd-party/segger-rtt-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/segger-rtt-xpack)](https://github.com/xpack-3rd-party/segger-rtt-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/segger-rtt-xpack)](https://github.com/xpack-3rd-party/segger-rtt-xpack/tags/)
+
+#### [xpack-3rd-party/segger-system-view-xpack](https://github.com/xpack-3rd-party/segger-system-view-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/segger-system-view-xpack)](https://github.com/xpack-3rd-party/segger-system-view-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/segger-system-view-xpack)](https://github.com/xpack-3rd-party/segger-system-view-xpack/tags/)
+
 
 ## µOS++ IVe (work in progress)
 
