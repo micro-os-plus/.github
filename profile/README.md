@@ -77,7 +77,7 @@ There are also several source packages with 3rd party content, grouped in a sepa
 #### [xpack-3rd-party/chan-fatfs-xpack](https://github.com/xpack-3rd-party/chan-fatfs-xpack/)
 
 [![GitHub package.json version](https://img.shields.io/github/package-json/v/xpack-3rd-party/chan-fatfs-xpack?color=blue)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/chan-fatfs-xpack)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/tags/)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/xpack-3rd-party/chan-fatfs-xpack?color=blue)](https://github.com/xpack-3rd-party/chan-fatfs-xpack/tags/)
 
 #### [xpack-3rd-party/libucontext-xpack](https://github.com/xpack-3rd-party/libucontext-xpack/)
 
