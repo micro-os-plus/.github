@@ -152,15 +152,6 @@ The projects are listed in alphabetical order. The **version** badge shows the p
 [![CI on Push](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/diag-trace-xpack/actions/workflows/test-ci.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fmicro-os-plus.github.io%2Fdiag-trace-xpack%2F)](https://micro-os-plus.github.io/diag-trace-xpack/)
 
-#### [micro-test-plus-xpack](https://github.com/micro-os-plus/micro-test-plus-xpack/)
-
-[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-test-plus-xpack)](https://github.com/micro-os-plus/micro-test-plus-xpack/blob/xpack/package.json)
-[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-test-plus-xpack)](https://github.com/micro-os-plus/micro-test-plus-xpack/tags/)
-[![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/micro-test-plus.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/micro-test-plus/)
-[![npm](https://img.shields.io/npm/dt/@micro-os-plus/micro-test-plus)](https://www.npmjs.com/package/@micro-os-plus/micro-test-plus/)
-[![CI on Push](https://github.com/micro-os-plus/micro-test-plus-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/micro-test-plus-xpack/actions/workflows/test-ci.yml)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fmicro-os-plus.github.io%2Fmicro-test-plus-xpack%2F)](https://micro-os-plus.github.io/micro-test-plus-xpack/)
-
 #### [semihosting-xpack](https://github.com/micro-os-plus/semihosting-xpack/)
 
 [![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/semihosting-xpack)](https://github.com/micro-os-plus/semihosting-xpack/blob/xpack/package.json)
@@ -279,6 +270,16 @@ These packages require some more updates and attention to be fully functional.
 [![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/version-xpack)](https://github.com/micro-os-plus/version-xpack/tags/)
 [![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/version.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/version/)
 
+#### [micro-test-plus-xpack](https://github.com/micro-os-plus/micro-test-plus-xpack/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-test-plus-xpack)](https://github.com/micro-os-plus/micro-test-plus-xpack/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-test-plus-xpack)](https://github.com/micro-os-plus/micro-test-plus-xpack/tags/)
+[![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/micro-test-plus.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/micro-test-plus/)
+[![npm](https://img.shields.io/npm/dt/@micro-os-plus/micro-test-plus)](https://www.npmjs.com/package/@micro-os-plus/micro-test-plus/)
+[![CI on Push](https://github.com/micro-os-plus/micro-test-plus-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/micro-test-plus-xpack/actions/workflows/test-ci.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fmicro-os-plus.github.io%2Fmicro-test-plus-xpack%2F)](https://micro-os-plus.github.io/micro-test-plus-xpack/)
+
+
 ### Build helper
 
 #### [build-helper-xpack](https://github.com/micro-os-plus/build-helper-xpack/)
@@ -288,7 +289,14 @@ These packages require some more updates and attention to be fully functional.
 [![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/build-helper.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/build-helper/)
 [![CI on Push](https://github.com/micro-os-plus/build-helper-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/build-helper-xpack/actions/workflows/test-ci.yml)
 
-## Project templates
+## Git project template
+
+#### [micro-os-plus-xpack-template](https://github.com/micro-os-plus/micro-os-plus-xpack-template/)
+
+[![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/micro-os-plus-xpack-template)](https://github.com/micro-os-plus/micro-os-plus-xpack-template/blob/xpack/package.json)
+[![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/micro-os-plus-xpack-template)](https://github.com/micro-os-plus/micro-os-plus-xpack-template/tags/)
+
+## xpm project templates
 
 Projects that can be used with `xpm init --template`:
 
