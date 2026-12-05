@@ -12,7 +12,7 @@ An aggregate of all packages as Git submodules:
 
 ### Source packages
 
-The original monolithic version of the project is available from:
+The original (less modular) version of the project is available from:
 
 #### [micro-os-plus-iii-rtos-xpack](https://github.com/micro-os-plus/micro-os-plus-iii-rtos-xpack)
 
