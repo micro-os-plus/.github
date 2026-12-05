@@ -319,8 +319,6 @@ These packages require some more updates and attention to be fully functional.
 
 [![GitHub package.json version](https://img.shields.io/github/package-json/v/micro-os-plus/build-helper-xpack)](https://github.com/micro-os-plus/build-helper-xpack/blob/xpack/package.json)
 [![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/micro-os-plus/build-helper-xpack)](https://github.com/micro-os-plus/build-helper-xpack/tags/)
-[![npm (scoped)](https://img.shields.io/npm/v/@micro-os-plus/build-helper.svg?color=blue)](https://www.npmjs.com/package/@micro-os-plus/build-helper/)
-[![CI on Push](https://github.com/micro-os-plus/build-helper-xpack/actions/workflows/test-ci.yml/badge.svg)](https://github.com/micro-os-plus/build-helper-xpack/actions/workflows/test-ci.yml)
 
 ## Git project template
 
