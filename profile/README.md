@@ -6,6 +6,8 @@
 
 ### Monorepo
 
+An aggregate of all packages as Git submodules:
+
 #### [micro-os-plus-iii-suite](https://github.com/micro-os-plus/micro-os-plus-iii-suite)
 
 ### Source packages
@@ -67,6 +69,8 @@ There are also several source packages with 3rd party content, grouped in a sepa
 **µOS++ IVe** will be the fourth edition of µOS++. Work is currently under way to modularise the project, with code split over several source packages, each stored in a separate Git repo.
 
 ### Monorepo
+
+An aggregate of all packages as Git submodules:
 
 #### [micro-os-plus-iv-suite](https://github.com/micro-os-plus/micro-os-plus-iv-suite)
 
