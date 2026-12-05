@@ -4,8 +4,11 @@
 
 **µOS++ IIIe** (_micro oh ɛs plus plus third edition_) is the third iteration of µOS++, a POSIX-like, portable, open source, royalty-free, multi-tasking real-time framework intended for 32/64-bits embedded applications, written in C++. ([User's manual](http://micro-os-plus.github.io/user-manual/), [API reference](http://micro-os-plus.github.io/reference/cmsis-plus/))
 
+### Monorepo
 
-#### [micro-os-plus-iii-suite](https://github.com/micro-os-plus/micro-os-plus-iii-suite) - monorepo
+#### [micro-os-plus-iii-suite](https://github.com/micro-os-plus/micro-os-plus-iii-suite)
+
+### Source packages
 
 The original monolithic version of the project is available from:
 
@@ -63,9 +66,11 @@ There are also several source packages with 3rd party content, grouped in a sepa
 
 **µOS++ IVe** will be the fourth edition of µOS++. Work is currently under way to modularise the project, with code split over several source packages, each stored in a separate Git repo.
 
-#### [micro-os-plus-iv-suite](https://github.com/micro-os-plus/micro-os-plus-iv-suite) - monorepo
+### Monorepo
 
-### µOS++ source packages
+#### [micro-os-plus-iv-suite](https://github.com/micro-os-plus/micro-os-plus-iv-suite)
+
+### Source packages
 
 These packages are fully functional and used during tests. Some of them have full documentation in the web sites.
 
